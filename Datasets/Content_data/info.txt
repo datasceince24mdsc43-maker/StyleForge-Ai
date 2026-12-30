@@ -1,0 +1,4 @@
+You can Download dataset from COCO 2017 test dataset
+or from below commads from commad prompt 
+
+wget -c -P "directory where you want to store" http://images.cocodataset.org/zips/test2017.zip
